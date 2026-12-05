@@ -1,5 +1,5 @@
 #!/bin/bash
-clear
+
 
 BLACK='\e[30m'
 RED='\e[31m'
