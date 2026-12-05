@@ -1,6 +1,8 @@
-<p align="center"><img src="https://github.com/thehackingsage/hacktonian/blob/master/logo.png?raw=true" /></p>
+<p align="center"><img src="https://github.com/cars4abv/hacktronian2.0/blob/master/logo.png?raw=true" /></p>
 <br>
 <p align="center">***Pentesing Tools That All Hacker Needs.***</p>
+
+> Requires **Python 3** (Python 2 is no longer supported).
 
 ## HACKTRONIAN Menu :
 
@@ -94,13 +96,15 @@
 
 This Tool Must Run As ROOT !!!
 
-```git clone https://github.com/thehackingsage/hacktronian.git```
+Make sure Python 3 is installed (Debian/Ubuntu/Kali: `sudo apt-get install -y python3`)
 
-```cd hacktronian```
+```git clone https://github.com/cars4abv/hacktronian2.0.git```
+
+```cd hacktronian2.0```
 
 ```chmod +x install.sh```
 
-```./install.sh```
+```sudo ./install.sh```
 
 That's it.. you can execute tool by typing **hacktronian**
 
@@ -108,17 +112,15 @@ That's it.. you can execute tool by typing **hacktronian**
 
 Open [Termux](https://play.google.com/store/apps/details?id=com.termux)
 
-```pkg install git```
+```pkg install git python```
 
-```pkg install python```
+```git clone https://github.com/cars4abv/hacktronian2.0.git```
 
-```git clone https://github.com/thehackingsage/hacktronian.git```
-
-```cd hacktronian```
+```cd hacktronian2.0```
 
 ```chmod +x hacktronian.py```
 
-```python2 hacktronian.py```
+```python hacktronian.py```
 
 ## Video Tutorial : 
 
@@ -126,7 +128,7 @@ YouTube : https://www.youtube.com/watch?v=1LJlyQAQby4
 
 ## License :
 
-[MIT Licence](https://github.com/thehackingsage/hacktronian/blob/master/LICENSE)
+[MIT Licence](https://github.com/cars4abv/hacktronian2.0/blob/master/LICENSE)
 
 That's It... If You Like This Repo. Please Share This With Your Friends..
 
